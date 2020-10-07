@@ -42,14 +42,16 @@ For more information on managing conda enviroments, see [this](https://docs.cond
 
 # step 5 
 
+Currently, the data directories are hard coded into the `.sh` files. Future work will add command line functionality to define those. To edit this, open the `.sh` file and modify the variables at the top of the script to define `input`, `output`, `slide`, `scene`.
+
 ```bash 
-$ ./run_registration.sh --input /home/exacloud/lustre1/NGSdev/evansna/cyclicIF/data --output /home/exacloud/lustre1/NGSdev/evansna/cyclicIF/output --slide S1 --scene Scene-1
+$ ./run_registration.sh
 ```
 
 Or in parrallel: 
 
 ```bash 
-$ ./run_registration_batch.sh --input /home/exacloud/lustre1/NGSdev/evansna/cyclicIF/data --output /home/exacloud/lustre1/NGSdev/evansna/cyclicIF/output --slide S1 --scene Scene-1
+$ ./run_registration_batch.sh
 ```
 
 # step 6 
