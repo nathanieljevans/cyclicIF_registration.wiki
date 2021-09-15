@@ -20,11 +20,11 @@ Output will be saved to the folder: `D:\cyclicIF_outputs\6_Dhivya_EXAMPLE`     (
 
 [mounting instructions](https://github.com/nathanieljevans/cyclicIF_registration/wiki/mounting-RDS-partition-on-WSL). 
 
-![](./step1.gif) 
+![](https://github.com/nathanieljevans/cyclicIF_registration/blob/master/docs/step1.gif) 
 
 # Step 2: Initialize project folder 
 
-![](./step2.gif) 
+![](https://github.com/nathanieljevans/cyclicIF_registration/blob/master/docs/step2.gif) 
 
 # Step 3: Update paths in "run_experiment_registration.sh" 
 
@@ -35,17 +35,17 @@ Additionally, there were multiple redundant lines (I was using during dev)
 
 These changes have since been updated in the repo, so `init_project.sh` will copy the updated (and improved) files into your project folder.   
 
-![](./Step3.gif) 
+![](https://github.com/nathanieljevans/cyclicIF_registration/blob/master/docs/step3.gif) 
 
 # Step 4: Update/check "config.py" parameters 
 
 Note, I don't actually change anything of importance in the below gif. It's intended to give you an overview of the `config.py` file. 
 
-![](./step4.gif) 
+![](https://github.com/nathanieljevans/cyclicIF_registration/blob/master/docs/step4.gif) 
 
 # Step 5: Run the registration 
 
-![](./step5.gif)
+![](https://github.com/nathanieljevans/cyclicIF_registration/blob/master/docs/step5.gif)
 
 
 
